@@ -1,0 +1,8 @@
+
+{
+  "name": "Henry's Burgers N Cream | Best Burgers & Shakes | Brookwood, AL",
+  "description": "Brookwood's favorite roadside stop for juicy burgers, crispy tots, and hand-scooped ice cream. Experience the classic American diner taste at Henry's.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
